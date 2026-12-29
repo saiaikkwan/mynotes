@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/branding/mynotes-logo.png" alt="MyNotes Logo" width="128" />
+<img src="assets/branding/wordmark.svg" alt="MyNotes" width="360" />
 
-# MyNotes
+---
 
 **Lightweight. Offline-first. Markdown-ready.**
 
