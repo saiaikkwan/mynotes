@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/branding/mynotes-banner.svg" alt="MyNotes" width="720" />
+<img src="assets/branding/workmark" alt="MyNotes" width="720" />
 
 ---
 
