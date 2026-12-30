@@ -2,8 +2,6 @@
 
 <img src="assets/branding/mynotes-banner.svg" alt="MyNotes" width="720" />
 
----
-
 **Lightweight. Offline-first. Markdown-ready.**
 
 ![Android version](https://img.shields.io/badge/Android-v0.2.6%2B8-3DDC84?style=plastic&logo=android&logoColor=white)
